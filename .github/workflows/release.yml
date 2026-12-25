@@ -1,0 +1,14 @@
+name: release
+on:
+  push:
+    branches: [apk]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v$(cat VERSION)" TripCompanion.apk --target main --title "Trip Companion $(cat VERSION)" --notes-file notes.md --latest
