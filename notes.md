@@ -1,5 +1,5 @@
 **iPhone:** open https://tripcompanion-app.github.io/ in Safari. **Android:** download `TripCompanion.apk` below.
 
-- The language can be chosen at the top of the first screen: Greek, English, Spanish, German, Italian.
-- Settings → "Send the app to a friend": one message with the link for iPhone and for Android.
-- Web page: an Android phone is shown where to download the app.
+- Assistant: it finds the stop you name, on the right day. If more than one stop fits, it shows a list and asks.
+- Export: the PDF shows its progress while it is being made, and time ranges are printed in full.
+- Texts with numbers are correct for one and for many in all five languages.
