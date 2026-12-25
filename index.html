@@ -1,6 +1,7 @@
 <!doctype html>
-<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Trip Companion · Βιβλιοθήκη ταξιδιών</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trip Companion · Trip library</title>
+<meta name="description" content="Free offline travel app for iPhone and Android, with ready-made trips.">
 <style>
 :root{--bg:#fff;--ink:#111;--mut:#666;--line:#d9d9d9;--red:#e4002b}
 @media (prefers-color-scheme:dark){:root{--bg:#0d0d0d;--ink:#f0f0f0;--mut:#9a9a9a;--line:#2c2c2c}}
@@ -9,17 +10,35 @@ header{border-top:4px solid var(--red);padding:28px 16px 16px;max-width:760px;ma
 h1{font-size:34px;line-height:1.1;margin:0 0 6px;font-weight:800;letter-spacing:-.01em}header p{margin:0;color:var(--mut)}
 main{max-width:760px;margin:0 auto;padding:0 16px 40px}ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 li{border-bottom:1px solid var(--line);padding:16px 0}li b{font-size:20px;font-weight:800}li small{display:block;color:var(--mut);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:2px 0 6px}
-li p{margin:0 0 10px}a.btn{display:inline-block;border:1px solid var(--ink);padding:8px 14px;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
-.get{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}.get a{flex:1 1 240px;border:2px solid var(--ink);padding:14px 16px;color:var(--ink);text-decoration:none}.get a b{display:block;font-size:20px;font-weight:800}.get a span{color:var(--mut);font-size:14px}.get a:first-child{background:var(--ink);color:var(--bg)}.get a:first-child span{color:inherit}
+li p{margin:0 0 10px}a.btn{display:inline-block;border:1px solid var(--ink);padding:11px 14px;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}.get a{flex:1 1 240px;border:2px solid var(--ink);padding:14px 16px;color:var(--ink);text-decoration:none}.get a b{display:block;font-size:20px;font-weight:800}.get a span{color:var(--mut);font-size:14px}.get a.me{order:-1;background:var(--ink);color:var(--bg)}.get a.me span{color:inherit}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.lang{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--ink);background:none;color:var(--ink);font:700 14px system-ui,sans-serif;cursor:pointer}
 h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:32px 0 8px}
 </style></head><body>
-<header><h1>Βιβλιοθήκη ταξιδιών</h1><p>Έτοιμα ταξίδια για την εφαρμογή Trip Companion. Άνοιξέ τα από την εφαρμογή: Τα ταξίδια μου → Βιβλιοθήκη ταξιδιών.</p></header>
-<main><div class="get"><a href="https://tripcompanion-app.github.io/"><b>iPhone</b><span>Άνοιξέ τη στο Safari, χωρίς App Store · Open in Safari</span></a><a href="https://github.com/tripcompanion-app/trip-library/releases/latest/download/TripCompanion.apk"><b>Android</b><span>Κατέβασε την εφαρμογή (.apk) · Download</span></a></div><ul id="l"><li>…</li></ul>
-<h2>Δώρισε το ταξίδι σου</h2><p>Από την εφαρμογή: Βιβλιοθήκη ταξιδιών → Δώρισε το ταξίδι σου. Ανοίγει ένα <a href="https://github.com/tripcompanion-app/trip-library/issues/new">issue</a>· επισύναψε το αρχείο.</p>
-<p style="color:var(--mut);font-size:14px">Ώρες και τιμές ενδεικτικές. Άδεια CC BY 4.0. <a href="privacy.html" style="color:inherit">Απόρρητο · Privacy</a></p></main>
+<header><div class="top"><h1 data-t="h"></h1><button class="lang" type="button" data-t="other"></button></div><p data-t="sub"></p></header>
+<main><div class="get"><a id="ios" href="https://tripcompanion-app.github.io/"><b>iPhone</b><span data-t="ios"></span></a><a id="apk" href="https://github.com/tripcompanion-app/trip-library/releases/latest/download/TripCompanion.apk"><b>Android</b><span data-t="apk"></span></a></div><ul id="l"><li>…</li></ul>
+<h2 data-t="give"></h2><p><span data-t="how"></span></p><p><a class="btn" href="https://github.com/tripcompanion-app/trip-library/issues/new" data-t="issue"></a></p>
+<p style="color:var(--mut);font-size:14px" data-t="note"></p><p><a class="btn" href="privacy.html" data-t="priv"></a></p></main>
 <script>
-fetch('index.json').then(r => r.json()).then(j => {
-  const e = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-  document.getElementById('l').innerHTML = j.trips.map(t => `<li><small>${t.days} μέρες · ${e(t.countries.join(', '))}</small><b>${e(t.title)}</b><p>${e(t.desc)}</p><a class="btn" href="${e(t.file)}" download>Κατέβασε (.json)</a></li>`).join('');
-});
+// English first, for everyone; the button (or #el in the address) shows the page in Greek
+const T = {
+  en: {h: 'Trip library', other: 'Ελληνικά', sub: 'Ready-made trips for the Trip Companion app. Open them inside the app: My trips → Trip library.', ios: 'Open it in Safari, no App Store', apk: 'Download the app (.apk)',
+    give: 'Give your trip', how: 'In the app: Trip library → Give your trip. It opens an issue on GitHub; attach the file.', issue: 'Open an issue', note: 'Times and prices are indicative. Licence CC BY 4.0.', priv: 'Privacy', days: 'days', get: 'Download (.json)', title: 'Trip Companion · Trip library'},
+  el: {h: 'Βιβλιοθήκη ταξιδιών', other: 'English', sub: 'Έτοιμα ταξίδια για την εφαρμογή Trip Companion. Άνοιξέ τα από την εφαρμογή: Τα ταξίδια μου → Βιβλιοθήκη ταξιδιών.', ios: 'Άνοιξέ τη στο Safari, χωρίς App Store', apk: 'Κατέβασε την εφαρμογή (.apk)',
+    give: 'Δώρισε το ταξίδι σου', how: 'Από την εφαρμογή: Βιβλιοθήκη ταξιδιών → Δώρισε το ταξίδι σου. Ανοίγει ένα issue στο GitHub· επισύναψε το αρχείο.', issue: 'Άνοιξε issue', note: 'Ώρες και τιμές ενδεικτικές. Άδεια CC BY 4.0.', priv: 'Απόρρητο', days: 'μέρες', get: 'Κατέβασε (.json)', title: 'Trip Companion · Βιβλιοθήκη ταξιδιών'}
+};
+const e = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+let trips = [];
+function draw() {
+  const l = location.hash === '#el' ? 'el' : 'en', t = T[l];
+  document.documentElement.lang = l;
+  document.title = t.title;
+  document.querySelectorAll('[data-t]').forEach(x => (x.textContent = t[x.dataset.t]));
+  // the trips of the page's language first
+  if (trips.length) document.getElementById('l').innerHTML = [...trips].sort((a, b) => (b.lang === l) - (a.lang === l)).map(x => `<li lang="${e(x.lang)}"><small>${x.days} ${t.days} · ${e(x.countries.join(', '))}</small><b>${e(x.title)}</b><p>${e(x.desc)}</p><a class="btn" href="${e(x.file)}" download>${t.get}</a></li>`).join('');
+}
+document.querySelector('.lang').onclick = () => { history.replaceState(null, '', location.hash === '#el' ? '#' : '#el'); draw(); };
+addEventListener('hashchange', draw);
+document.getElementById(/Android/.test(navigator.userAgent) ? 'apk' : 'ios').className = 'me';
+draw();
+fetch('index.json').then(r => r.json()).then(j => { trips = j.trips; draw(); });
 </script></body></html>

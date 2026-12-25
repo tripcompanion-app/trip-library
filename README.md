@@ -13,10 +13,6 @@ days, times, trains, stays, budget, lists.
 
 | Trip | Days | Language |
 |---|---|---|
-| [Μεσόγειος και Άλπεις](trips/med-alps-14.trip.json) | 14 | el |
-| [Βαλκάνια σε 10 μέρες](trips/balkans-10.trip.json) | 10 | el |
-| [DiscoverEU 21 μέρες με 300 €](trips/discovereu-21.trip.json) | 21 | el |
-| [American Dream με τρένο](trips/american-dream.trip.json) | 16 | el |
 | [Classic Interrail: Amsterdam → Rome](trips/classic-amsterdam-rome.trip.json) | 14 | en |
 | [Scandinavia by train](trips/scandinavia-10.trip.json) | 10 | en |
 | [Iberia: Lisbon → Barcelona](trips/iberia-10.trip.json) | 10 | en |
@@ -29,6 +25,10 @@ days, times, trains, stays, budget, lists.
 | [UK and Ireland by train](trips/uk-ireland.trip.json) | 10 | en |
 | [DiscoverEU first trip](trips/discovereu-first.trip.json) | 7 | en |
 | [Mediterranean coast](trips/mediterranean-coast.trip.json) | 12 | en |
+| [Μεσόγειος και Άλπεις](trips/med-alps-14.trip.json) | 14 | el |
+| [Βαλκάνια σε 10 μέρες](trips/balkans-10.trip.json) | 10 | el |
+| [DiscoverEU 21 μέρες με 300 €](trips/discovereu-21.trip.json) | 21 | el |
+| [American Dream με τρένο](trips/american-dream.trip.json) | 16 | el |
 
 ## Add a trip to the app
 In the app: **My trips → Tools → Trip library** → pick a trip and your start date (all days move with it).
