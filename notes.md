@@ -1,5 +1,5 @@
 **iPhone:** open https://tripcompanion-app.github.io/ in Safari. **Android:** download `TripCompanion.apk` below.
 
-- iPhone: a big button at the first opening shows how to put the app on the Home Screen, with an arrow to the right place in Safari. A line on the main screens keeps it at hand until it is done.
-- The trip library moved to a new address. The app follows by itself; your trips stay as they are.
-- Update notice: a version that has just been installed is no longer offered again.
+- The language can be chosen at the top of the first screen: Greek, English, Spanish, German, Italian.
+- Settings → "Send the app to a friend": one message with the link for iPhone and for Android.
+- Web page: an Android phone is shown where to download the app.
