@@ -1,5 +1,5 @@
-**iPhone:** open https://tripcompanion-app.github.io/ in Safari. **Android:** download `TripCompanion.apk` below.
+**iPhone:** open https://tripcompanion-app.github.io/ in Safari or Chrome. **Android:** download `TripCompanion.apk` below.
 
-- Assistant: it finds the stop you name, on the right day. If more than one stop fits, it shows a list and asks.
-- Export: the PDF shows its progress while it is being made, and time ranges are printed in full.
-- Texts with numbers are correct for one and for many in all five languages.
+- iPhone: the guide for the Home Screen shows where the share button is in Chrome, not only in Safari.
+- The page no longer zooms in by accident, so the buttons always respond. The map still zooms.
+- Photos, tickets and PDFs zoom inside their own screen, with two fingers or a double tap.
