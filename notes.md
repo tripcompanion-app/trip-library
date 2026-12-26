@@ -1,5 +1,5 @@
 **iPhone:** open https://tripcompanion-app.github.io/ in Safari or Chrome. **Android:** download `TripCompanion.apk` below.
 
-- iPhone: the guide for the Home Screen shows where the share button is in Chrome, not only in Safari.
-- The page no longer zooms in by accident, so the buttons always respond. The map still zooms.
-- Photos, tickets and PDFs zoom inside their own screen, with two fingers or a double tap.
+- A day trip is one day: there and back on the same day, with no place to sleep and no second city.
+- The town you leave from is no longer added as a stop.
+- Towns whose country is missing in the search results, such as Bratislava, are found again.
