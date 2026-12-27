@@ -71,6 +71,13 @@
   "issues": "https://github.com/tripcompanion-app/trip-library/issues/new"
  },
  "news": {
+  "0.5.10.1": {
+    "el": ["Ένα ταξίδι έχει ακριβώς όσες μέρες ζητάς, και η πόλη που φεύγεις δεν παίρνει διανυκτέρευση.", "Τίποτα δεν λέγεται «αποθηκεύτηκε» αν δεν έγινε, και ό,τι γράφεις μένει αν κλείσει η εφαρμογή ή κοπεί το internet.", "Οι φωτογραφίες iPhone (HEIC) ανοίγουν ή σου λέει τι να κάνεις.", "Σωστές ώρες όταν το κινητό είναι σε άλλη ζώνη και στα νυχτερινά τρένα."],
+    "en": ["A trip has exactly the days you ask for, and the town you leave from gets no night.", "Nothing is called saved unless it is, and what you type stays if the app closes or the internet drops.", "iPhone photos (HEIC) open, or you are told what to do.", "Right hours when the phone is in another time zone, and for night trains."],
+    "es": ["Un viaje tiene justo los días que pides, y la ciudad de salida no lleva noche.", "Nada se da por guardado si no lo está, y lo que escribes se queda si la app se cierra o se corta internet.", "Las fotos de iPhone (HEIC) se abren, o te dice qué hacer.", "Horas correctas con el móvil en otra zona horaria y en los trenes nocturnos."],
+    "de": ["Eine Reise hat genau so viele Tage, wie du willst, und der Startort bekommt keine Nacht.", "Nichts gilt als gespeichert, wenn es nicht stimmt, und was du schreibst, bleibt, wenn die App schließt oder das Internet abbricht.", "iPhone-Fotos (HEIC) lassen sich öffnen, oder du erfährst, was zu tun ist.", "Richtige Zeiten, wenn das Handy in einer anderen Zeitzone ist, und bei Nachtzügen."],
+    "it": ["Un viaggio ha esattamente i giorni che chiedi, e la città di partenza non ha notti.", "Niente risulta salvato se non lo è, e quello che scrivi resta se l’app si chiude o cade internet.", "Le foto dell’iPhone (HEIC) si aprono, oppure ti dice cosa fare.", "Orari giusti con il telefono in un altro fuso orario e per i treni notturni."]
+  },
   "0.5.10": {
    "el": [
     "Όλα τα παράθυρα έχουν την ίδια, πιο καθαρή όψη και κλείνουν με ένα σύρσιμο.",
