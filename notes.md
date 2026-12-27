@@ -1,5 +1,11 @@
 **iPhone:** open https://tripcompanion-app.github.io/ in Safari or Chrome. **Android:** download `TripCompanion.apk` below.
 
-- A day trip is one day: there and back on the same day, with no place to sleep and no second city.
-- The town you leave from is no longer added as a stop.
-- Towns whose country is missing in the search results, such as Bratislava, are found again.
+Fixes only.
+
+- Notifications, widget and delay checks always belong to the trip that is on now, and stop when it is deleted
+- Booking codes, PINs, Wi-Fi and door codes stay on the phone when a trip, a calendar or a question to the AI leaves it
+- Group: renamed people keep their expenses, nothing is lost when two change the same thing
+- Expenses: other currencies are converted or asked about, the quick expense finds the right amount
+- Ticks, expenses and the journal follow when lists or dates change
+- 12-hour times, tickets in five languages, journeys that clash
+- Two open tabs no longer overwrite each other
