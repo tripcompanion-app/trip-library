@@ -1,6 +1,6 @@
 {
  "schema": "tc-config/1",
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "note": "Addresses of the free services the Trip Companion app uses. First = tried first. Edit here to fix the app without a new APK.",
  "services": {
   "transitous": [
@@ -69,5 +69,34 @@
  "report": {
   "to": "csd6310@csd.uoc.gr",
   "issues": "https://github.com/tripcompanion-app/trip-library/issues/new"
+ },
+ "news": {
+  "0.5.10": {
+   "el": [
+    "Όλα τα παράθυρα έχουν την ίδια, πιο καθαρή όψη και κλείνουν με ένα σύρσιμο.",
+    "Πράσινο με τικ σε ό,τι είναι έτοιμο, κλεισμένο ή στην ώρα του.",
+    "Οι νέες εκδόσεις φαίνονται σε μεγάλο παράθυρο, με τα βήματα για να μπουν."
+   ],
+   "en": [
+    "All windows share one clearer look and close with a swipe.",
+    "Green with a tick on what is ready, booked or on time.",
+    "New versions show in a big window, with the steps to install them."
+   ],
+   "es": [
+    "Todas las ventanas tienen el mismo aspecto, más claro, y se cierran deslizando.",
+    "Verde con una marca en lo que está listo, reservado o a su hora.",
+    "Las versiones nuevas salen en una ventana grande, con los pasos para instalarlas."
+   ],
+   "de": [
+    "Alle Fenster sehen gleich und klarer aus und schließen sich mit einem Wisch.",
+    "Grün mit Häkchen bei allem, was bereit, gebucht oder pünktlich ist.",
+    "Neue Versionen erscheinen in einem großen Fenster, mit den Schritten zur Installation."
+   ],
+   "it": [
+    "Tutte le finestre hanno lo stesso aspetto, più chiaro, e si chiudono con un gesto.",
+    "Verde con una spunta su ciò che è pronto, prenotato o in orario.",
+    "Le nuove versioni appaiono in una finestra grande, con i passaggi per installarle."
+   ]
+  }
  }
 }
