@@ -1,6 +1,6 @@
 {
  "schema": "tc-config/1",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Addresses of the free services the Trip Companion app uses. First = tried first. Edit here to fix the app without a new APK.",
  "services": {
   "transitous": [
@@ -71,6 +71,13 @@
   "issues": "https://github.com/tripcompanion-app/trip-library/issues/new"
  },
  "news": {
+  "0.5.10.3": {
+    "el": ["Ο χάρτης στρίβει με δύο δάχτυλα. Ένα πάτημα στην πυξίδα τον γυρίζει στον βορρά.", "Ένα τρένο λίγο μετά τα μεσάνυχτα φαίνεται στη ζωντανή ειδοποίηση από το βράδυ.", "Τα έγγραφα με PIN μπαίνουν σωστά στα νέα αντίγραφα και ανοίγουν και σε νέο κινητό. Φτιάξε ένα νέο αντίγραφο.", "Βελτιώσεις ασφάλειας και σταθερότητας."],
+    "en": ["The map can be rotated with two fingers; a compass button turns it back to north.", "A train just after midnight is in the live notification from the evening before.", "New backups carry the documents with a PIN properly, so they also open on a new phone. Make a new backup.", "Security and stability improvements."],
+    "es": ["El mapa gira con dos dedos. Un toque en la brújula lo vuelve a poner con el norte arriba.", "Un tren poco después de medianoche aparece en la notificación en vivo desde la tarde anterior.", "Las copias nuevas guardan bien los documentos con PIN y se abren también en un móvil nuevo. Haz una copia nueva.", "Mejoras de seguridad y estabilidad."],
+    "de": ["Die Karte lässt sich mit zwei Fingern drehen. Ein Tipp auf den Kompass richtet sie wieder nach Norden aus.", "Ein Zug kurz nach Mitternacht steht schon am Abend davor in der Live-Benachrichtigung.", "Neue Sicherungen enthalten Dokumente mit PIN richtig, sie lassen sich auch auf einem neuen Handy öffnen. Mach eine neue Sicherung.", "Verbesserungen bei Sicherheit und Stabilität."],
+    "it": ["La mappa ruota con due dita. Un tocco sulla bussola la riporta verso nord.", "Un treno poco dopo mezzanotte compare nella notifica in tempo reale già dalla sera prima.", "Le nuove copie contengono correttamente i documenti con PIN, che si aprono anche su un telefono nuovo. Fai una nuova copia.", "Miglioramenti di sicurezza e stabilità."]
+  },
   "0.5.10.2": {
     "el": ["Οι ειδοποιήσεις και το widget είναι πάντα του ταξιδιού που τρέχει τώρα, ό,τι ταξίδι κι αν κοιτάς.", "Όταν δίνεις ένα ταξίδι, οι κωδικοί, τα PIN και τα Wi-Fi μένουν στο κινητό σου.", "Έξοδα: η παρέα μοιράζεται σωστά όταν αλλάζει όνομα, και άλλο νόμισμα μετατρέπεται ή σε ρωτά.", "Τα τικ στις λίστες, τα έξοδα και το ημερολόγιο ακολουθούν όταν αλλάζεις ονόματα ή ημερομηνίες."],
     "en": ["Notifications and the widget always belong to the trip that is on now, whichever trip you are looking at.", "When you give a trip away, codes, PINs and Wi-Fi passwords stay on your phone.", "Expenses: the group is split correctly after a change of name, and another currency is converted or you are asked.", "Ticks in lists, expenses and the journal follow when you change names or dates."],
