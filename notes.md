@@ -1,11 +1,7 @@
 **iPhone:** open https://tripcompanion-app.github.io/ in Safari or Chrome. **Android:** download `TripCompanion.apk` below.
 
-Fixes only.
-
-- Notifications, widget and delay checks always belong to the trip that is on now, and stop when it is deleted
-- Booking codes, PINs, Wi-Fi and door codes stay on the phone when a trip, a calendar or a question to the AI leaves it
-- Group: renamed people keep their expenses, nothing is lost when two change the same thing
-- Expenses: other currencies are converted or asked about, the quick expense finds the right amount
-- Ticks, expenses and the journal follow when lists or dates change
-- 12-hour times, tickets in five languages, journeys that clash
-- Two open tabs no longer overwrite each other
+- The map can be rotated with two fingers; a compass button turns it back to north
+- A train just after midnight is in the live notification from the evening before
+- New backups carry the documents with a PIN, so they also open on a new phone (please make a new backup)
+- The app no longer closes at start on Android 8 and older
+- Security and stability improvements
