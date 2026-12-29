@@ -1,7 +1,7 @@
-**iPhone:** open https://tripcompanion-app.github.io/ in Safari or Chrome. **Android:** download `TripCompanion.apk` below.
+**Trip Companion is now called Dromolo**: same app, new name, https://dromolo-app.github.io/
 
-- The map can be rotated with two fingers; a compass button turns it back to north
-- A train just after midnight is in the live notification from the evening before
-- New backups carry the documents with a PIN, so they also open on a new phone (please make a new backup)
-- The app no longer closes at start on Android 8 and older
-- Security and stability improvements
+This is the last version with the old name.
+
+- Android: it takes your trips, expenses and documents to Dromolo. Install it over the one you have
+- iPhone: open the app from its icon and follow the steps: a backup with a password, then the new page
+- Nothing is deleted here
