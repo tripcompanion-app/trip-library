@@ -1,7 +1,7 @@
 {
  "schema": "tc-config/1",
- "updated": "2026-12-28",
- "note": "Addresses of the free services the Trip Companion app uses. First = tried first. Edit here to fix the app without a new APK.",
+ "updated": "2026-12-29",
+ "note": "Addresses of the free services the Dromolo app uses. First = tried first. Edit here to fix the app without a new APK.",
  "services": {
   "transitous": [
    "https://api.transitous.org/api/v1"
@@ -67,30 +67,159 @@
   ]
  },
  "report": {
-  "to": "csd6310@csd.uoc.gr",
+  "to": "dromolo.app@gmail.com",
   "issues": "https://github.com/tripcompanion-app/trip-library/issues/new"
  },
  "news": {
+  "0.5.11": {
+   "el": [
+    "Το Trip Companion λέγεται πια Dromolo. Τα ταξίδια, τα έξοδα και τα έγγραφά σου έρχονται όλα μαζί.",
+    "Πιο απλό ξεκίνημα: δύο μεγάλα κουμπιά, λιγότερες ερωτήσεις και το επόμενο βήμα πάντα στο Σήμερα.",
+    "Η διαδρομή φαίνεται αμέσως στον χάρτη, και με αργό internet.",
+    "Αν ανοίξεις τη σελίδα μέσα από άλλη εφαρμογή, σου δείχνει πώς να πας στον browser."
+   ],
+   "en": [
+    "Trip Companion is now called Dromolo. Your trips, expenses and documents all come along.",
+    "A simpler start: two big buttons, fewer questions, and the next step always on Today.",
+    "The route shows on the map at once, on slow internet too.",
+    "If you open the page inside another app, it shows you how to get to your browser."
+   ],
+   "es": [
+    "Trip Companion ahora se llama Dromolo. Tus viajes, gastos y documentos vienen contigo.",
+    "Un comienzo más sencillo: dos botones grandes, menos preguntas y el siguiente paso siempre en Hoy.",
+    "La ruta aparece al momento en el mapa, también con internet lento.",
+    "Si abres la página dentro de otra aplicación, te enseña cómo ir al navegador."
+   ],
+   "de": [
+    "Trip Companion heißt jetzt Dromolo. Deine Reisen, Ausgaben und Dokumente kommen alle mit.",
+    "Ein einfacherer Start: zwei große Knöpfe, weniger Fragen, und der nächste Schritt steht immer auf „Heute“.",
+    "Die Route ist sofort auf der Karte zu sehen, auch bei langsamem Internet.",
+    "Öffnest du die Seite in einer anderen App, zeigt sie dir den Weg in den Browser."
+   ],
+   "it": [
+    "Trip Companion ora si chiama Dromolo. I tuoi viaggi, le spese e i documenti vengono con te.",
+    "Un inizio più semplice: due grandi pulsanti, meno domande e il prossimo passo sempre in Oggi.",
+    "Il percorso appare subito sulla mappa, anche con internet lento.",
+    "Se apri la pagina dentro un’altra app, ti mostra come passare al browser."
+   ]
+  },
+  "0.5.10.4": {
+   "el": [
+    "Το Trip Companion γίνεται Dromolo: ίδια εφαρμογή, νέο όνομα.",
+    "Αυτή η έκδοση περνά εκεί τα ταξίδια, τα έξοδα και τα έγγραφά σου. Εδώ δεν σβήνεται τίποτα."
+   ],
+   "en": [
+    "Trip Companion becomes Dromolo: same app, new name.",
+    "This version takes your trips, expenses and documents there. Nothing is deleted here."
+   ],
+   "es": [
+    "Trip Companion pasa a ser Dromolo: la misma aplicación, con nombre nuevo.",
+    "Esta versión lleva allí tus viajes, gastos y documentos. Aquí no se borra nada."
+   ],
+   "de": [
+    "Trip Companion wird zu Dromolo: dieselbe App, neuer Name.",
+    "Diese Version bringt deine Reisen, Ausgaben und Dokumente dorthin. Hier wird nichts gelöscht."
+   ],
+   "it": [
+    "Trip Companion diventa Dromolo: stessa app, nuovo nome.",
+    "Questa versione porta lì i tuoi viaggi, le spese e i documenti. Qui non viene cancellato nulla."
+   ]
+  },
   "0.5.10.3": {
-    "el": ["Ο χάρτης στρίβει με δύο δάχτυλα. Ένα πάτημα στην πυξίδα τον γυρίζει στον βορρά.", "Ένα τρένο λίγο μετά τα μεσάνυχτα φαίνεται στη ζωντανή ειδοποίηση από το βράδυ.", "Τα έγγραφα με PIN μπαίνουν σωστά στα νέα αντίγραφα και ανοίγουν και σε νέο κινητό. Φτιάξε ένα νέο αντίγραφο.", "Βελτιώσεις ασφάλειας και σταθερότητας."],
-    "en": ["The map can be rotated with two fingers; a compass button turns it back to north.", "A train just after midnight is in the live notification from the evening before.", "New backups carry the documents with a PIN properly, so they also open on a new phone. Make a new backup.", "Security and stability improvements."],
-    "es": ["El mapa gira con dos dedos. Un toque en la brújula lo vuelve a poner con el norte arriba.", "Un tren poco después de medianoche aparece en la notificación en vivo desde la tarde anterior.", "Las copias nuevas guardan bien los documentos con PIN y se abren también en un móvil nuevo. Haz una copia nueva.", "Mejoras de seguridad y estabilidad."],
-    "de": ["Die Karte lässt sich mit zwei Fingern drehen. Ein Tipp auf den Kompass richtet sie wieder nach Norden aus.", "Ein Zug kurz nach Mitternacht steht schon am Abend davor in der Live-Benachrichtigung.", "Neue Sicherungen enthalten Dokumente mit PIN richtig, sie lassen sich auch auf einem neuen Handy öffnen. Mach eine neue Sicherung.", "Verbesserungen bei Sicherheit und Stabilität."],
-    "it": ["La mappa ruota con due dita. Un tocco sulla bussola la riporta verso nord.", "Un treno poco dopo mezzanotte compare nella notifica in tempo reale già dalla sera prima.", "Le nuove copie contengono correttamente i documenti con PIN, che si aprono anche su un telefono nuovo. Fai una nuova copia.", "Miglioramenti di sicurezza e stabilità."]
+   "el": [
+    "Ο χάρτης στρίβει με δύο δάχτυλα. Ένα πάτημα στην πυξίδα τον γυρίζει στον βορρά.",
+    "Ένα τρένο λίγο μετά τα μεσάνυχτα φαίνεται στη ζωντανή ειδοποίηση από το βράδυ.",
+    "Τα έγγραφα με PIN μπαίνουν σωστά στα νέα αντίγραφα και ανοίγουν και σε νέο κινητό. Φτιάξε ένα νέο αντίγραφο.",
+    "Βελτιώσεις ασφάλειας και σταθερότητας."
+   ],
+   "en": [
+    "The map can be rotated with two fingers; a compass button turns it back to north.",
+    "A train just after midnight is in the live notification from the evening before.",
+    "New backups carry the documents with a PIN properly, so they also open on a new phone. Make a new backup.",
+    "Security and stability improvements."
+   ],
+   "es": [
+    "El mapa gira con dos dedos. Un toque en la brújula lo vuelve a poner con el norte arriba.",
+    "Un tren poco después de medianoche aparece en la notificación en vivo desde la tarde anterior.",
+    "Las copias nuevas guardan bien los documentos con PIN y se abren también en un móvil nuevo. Haz una copia nueva.",
+    "Mejoras de seguridad y estabilidad."
+   ],
+   "de": [
+    "Die Karte lässt sich mit zwei Fingern drehen. Ein Tipp auf den Kompass richtet sie wieder nach Norden aus.",
+    "Ein Zug kurz nach Mitternacht steht schon am Abend davor in der Live-Benachrichtigung.",
+    "Neue Sicherungen enthalten Dokumente mit PIN richtig, sie lassen sich auch auf einem neuen Handy öffnen. Mach eine neue Sicherung.",
+    "Verbesserungen bei Sicherheit und Stabilität."
+   ],
+   "it": [
+    "La mappa ruota con due dita. Un tocco sulla bussola la riporta verso nord.",
+    "Un treno poco dopo mezzanotte compare nella notifica in tempo reale già dalla sera prima.",
+    "Le nuove copie contengono correttamente i documenti con PIN, che si aprono anche su un telefono nuovo. Fai una nuova copia.",
+    "Miglioramenti di sicurezza e stabilità."
+   ]
   },
   "0.5.10.2": {
-    "el": ["Οι ειδοποιήσεις και το widget είναι πάντα του ταξιδιού που τρέχει τώρα, ό,τι ταξίδι κι αν κοιτάς.", "Όταν δίνεις ένα ταξίδι, οι κωδικοί, τα PIN και τα Wi-Fi μένουν στο κινητό σου.", "Έξοδα: η παρέα μοιράζεται σωστά όταν αλλάζει όνομα, και άλλο νόμισμα μετατρέπεται ή σε ρωτά.", "Τα τικ στις λίστες, τα έξοδα και το ημερολόγιο ακολουθούν όταν αλλάζεις ονόματα ή ημερομηνίες."],
-    "en": ["Notifications and the widget always belong to the trip that is on now, whichever trip you are looking at.", "When you give a trip away, codes, PINs and Wi-Fi passwords stay on your phone.", "Expenses: the group is split correctly after a change of name, and another currency is converted or you are asked.", "Ticks in lists, expenses and the journal follow when you change names or dates."],
-    "es": ["Los avisos y el widget son siempre del viaje que está en marcha, mires el viaje que mires.", "Cuando compartes un viaje, los códigos, los PIN y las claves de Wi-Fi se quedan en tu móvil.", "Gastos: el grupo se reparte bien al cambiar un nombre, y otra moneda se convierte o te pregunta.", "Las marcas de las listas, los gastos y el diario acompañan cuando cambias nombres o fechas."],
-    "de": ["Benachrichtigungen und Widget gehören immer zur laufenden Reise, egal welche Reise du gerade ansiehst.", "Wenn du eine Reise weitergibst, bleiben Codes, PINs und WLAN-Passwörter auf deinem Handy.", "Ausgaben: Die Gruppe wird nach einer Namensänderung richtig aufgeteilt, eine andere Währung wird umgerechnet oder du wirst gefragt.", "Häkchen in Listen, Ausgaben und Tagebuch gehen mit, wenn du Namen oder Daten änderst."],
-    "it": ["Notifiche e widget sono sempre del viaggio in corso, qualunque viaggio tu stia guardando.", "Quando dai un viaggio a qualcuno, codici, PIN e password Wi-Fi restano sul tuo telefono.", "Spese: il gruppo si divide bene anche dopo un cambio di nome, e un’altra valuta viene convertita o ti viene chiesto.", "Le spunte delle liste, le spese e il diario seguono quando cambi nomi o date."]
+   "el": [
+    "Οι ειδοποιήσεις και το widget είναι πάντα του ταξιδιού που τρέχει τώρα, ό,τι ταξίδι κι αν κοιτάς.",
+    "Όταν δίνεις ένα ταξίδι, οι κωδικοί, τα PIN και τα Wi-Fi μένουν στο κινητό σου.",
+    "Έξοδα: η παρέα μοιράζεται σωστά όταν αλλάζει όνομα, και άλλο νόμισμα μετατρέπεται ή σε ρωτά.",
+    "Τα τικ στις λίστες, τα έξοδα και το ημερολόγιο ακολουθούν όταν αλλάζεις ονόματα ή ημερομηνίες."
+   ],
+   "en": [
+    "Notifications and the widget always belong to the trip that is on now, whichever trip you are looking at.",
+    "When you give a trip away, codes, PINs and Wi-Fi passwords stay on your phone.",
+    "Expenses: the group is split correctly after a change of name, and another currency is converted or you are asked.",
+    "Ticks in lists, expenses and the journal follow when you change names or dates."
+   ],
+   "es": [
+    "Los avisos y el widget son siempre del viaje que está en marcha, mires el viaje que mires.",
+    "Cuando compartes un viaje, los códigos, los PIN y las claves de Wi-Fi se quedan en tu móvil.",
+    "Gastos: el grupo se reparte bien al cambiar un nombre, y otra moneda se convierte o te pregunta.",
+    "Las marcas de las listas, los gastos y el diario acompañan cuando cambias nombres o fechas."
+   ],
+   "de": [
+    "Benachrichtigungen und Widget gehören immer zur laufenden Reise, egal welche Reise du gerade ansiehst.",
+    "Wenn du eine Reise weitergibst, bleiben Codes, PINs und WLAN-Passwörter auf deinem Handy.",
+    "Ausgaben: Die Gruppe wird nach einer Namensänderung richtig aufgeteilt, eine andere Währung wird umgerechnet oder du wirst gefragt.",
+    "Häkchen in Listen, Ausgaben und Tagebuch gehen mit, wenn du Namen oder Daten änderst."
+   ],
+   "it": [
+    "Notifiche e widget sono sempre del viaggio in corso, qualunque viaggio tu stia guardando.",
+    "Quando dai un viaggio a qualcuno, codici, PIN e password Wi-Fi restano sul tuo telefono.",
+    "Spese: il gruppo si divide bene anche dopo un cambio di nome, e un’altra valuta viene convertita o ti viene chiesto.",
+    "Le spunte delle liste, le spese e il diario seguono quando cambi nomi o date."
+   ]
   },
   "0.5.10.1": {
-    "el": ["Ένα ταξίδι έχει ακριβώς όσες μέρες ζητάς, και η πόλη που φεύγεις δεν παίρνει διανυκτέρευση.", "Τίποτα δεν λέγεται «αποθηκεύτηκε» αν δεν έγινε, και ό,τι γράφεις μένει αν κλείσει η εφαρμογή ή κοπεί το internet.", "Οι φωτογραφίες iPhone (HEIC) ανοίγουν ή σου λέει τι να κάνεις.", "Σωστές ώρες όταν το κινητό είναι σε άλλη ζώνη και στα νυχτερινά τρένα."],
-    "en": ["A trip has exactly the days you ask for, and the town you leave from gets no night.", "Nothing is called saved unless it is, and what you type stays if the app closes or the internet drops.", "iPhone photos (HEIC) open, or you are told what to do.", "Right hours when the phone is in another time zone, and for night trains."],
-    "es": ["Un viaje tiene justo los días que pides, y la ciudad de salida no lleva noche.", "Nada se da por guardado si no lo está, y lo que escribes se queda si la app se cierra o se corta internet.", "Las fotos de iPhone (HEIC) se abren, o te dice qué hacer.", "Horas correctas con el móvil en otra zona horaria y en los trenes nocturnos."],
-    "de": ["Eine Reise hat genau so viele Tage, wie du willst, und der Startort bekommt keine Nacht.", "Nichts gilt als gespeichert, wenn es nicht stimmt, und was du schreibst, bleibt, wenn die App schließt oder das Internet abbricht.", "iPhone-Fotos (HEIC) lassen sich öffnen, oder du erfährst, was zu tun ist.", "Richtige Zeiten, wenn das Handy in einer anderen Zeitzone ist, und bei Nachtzügen."],
-    "it": ["Un viaggio ha esattamente i giorni che chiedi, e la città di partenza non ha notti.", "Niente risulta salvato se non lo è, e quello che scrivi resta se l’app si chiude o cade internet.", "Le foto dell’iPhone (HEIC) si aprono, oppure ti dice cosa fare.", "Orari giusti con il telefono in un altro fuso orario e per i treni notturni."]
+   "el": [
+    "Ένα ταξίδι έχει ακριβώς όσες μέρες ζητάς, και η πόλη που φεύγεις δεν παίρνει διανυκτέρευση.",
+    "Τίποτα δεν λέγεται «αποθηκεύτηκε» αν δεν έγινε, και ό,τι γράφεις μένει αν κλείσει η εφαρμογή ή κοπεί το internet.",
+    "Οι φωτογραφίες iPhone (HEIC) ανοίγουν ή σου λέει τι να κάνεις.",
+    "Σωστές ώρες όταν το κινητό είναι σε άλλη ζώνη και στα νυχτερινά τρένα."
+   ],
+   "en": [
+    "A trip has exactly the days you ask for, and the town you leave from gets no night.",
+    "Nothing is called saved unless it is, and what you type stays if the app closes or the internet drops.",
+    "iPhone photos (HEIC) open, or you are told what to do.",
+    "Right hours when the phone is in another time zone, and for night trains."
+   ],
+   "es": [
+    "Un viaje tiene justo los días que pides, y la ciudad de salida no lleva noche.",
+    "Nada se da por guardado si no lo está, y lo que escribes se queda si la app se cierra o se corta internet.",
+    "Las fotos de iPhone (HEIC) se abren, o te dice qué hacer.",
+    "Horas correctas con el móvil en otra zona horaria y en los trenes nocturnos."
+   ],
+   "de": [
+    "Eine Reise hat genau so viele Tage, wie du willst, und der Startort bekommt keine Nacht.",
+    "Nichts gilt als gespeichert, wenn es nicht stimmt, und was du schreibst, bleibt, wenn die App schließt oder das Internet abbricht.",
+    "iPhone-Fotos (HEIC) lassen sich öffnen, oder du erfährst, was zu tun ist.",
+    "Richtige Zeiten, wenn das Handy in einer anderen Zeitzone ist, und bei Nachtzügen."
+   ],
+   "it": [
+    "Un viaggio ha esattamente i giorni che chiedi, e la città di partenza non ha notti.",
+    "Niente risulta salvato se non lo è, e quello che scrivi resta se l’app si chiude o cade internet.",
+    "Le foto dell’iPhone (HEIC) si aprono, oppure ti dice cosa fare.",
+    "Orari giusti con il telefono in un altro fuso orario e per i treni notturni."
+   ]
   },
   "0.5.10": {
    "el": [

@@ -15,15 +15,15 @@ li p{margin:0 0 10px}a.btn{display:inline-block;border:1px solid var(--ink);padd
 h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:32px 0 8px}
 </style></head><body>
 <header><div class="top"><h1 data-t="h"></h1><button class="lang" type="button" data-t="other"></button></div><p data-t="sub"></p></header>
-<main><div class="get"><a id="ios" href="https://tripcompanion-app.github.io/"><b>iPhone</b><span data-t="ios"></span></a><a id="apk" href="https://github.com/tripcompanion-app/trip-library/releases/latest/download/TripCompanion.apk"><b>Android</b><span data-t="apk"></span></a></div><ul id="l"><li>…</li></ul>
+<main><p id="moved" style="border:2px solid var(--ink);padding:14px 16px;margin:0 0 20px"><b data-t="mv1"></b> <span data-t="mv2"></span> <a href="https://dromolo-app.github.io/trip-library/" style="color:inherit;font-weight:700">dromolo-app.github.io</a></p><div class="get"><a id="ios" href="https://tripcompanion-app.github.io/"><b>iPhone</b><span data-t="ios"></span></a><a id="apk" href="https://github.com/tripcompanion-app/trip-library/releases/latest/download/TripCompanion.apk"><b>Android</b><span data-t="apk"></span></a></div><ul id="l"><li>…</li></ul>
 <h2 data-t="give"></h2><p><span data-t="how"></span></p><p><a class="btn" href="https://github.com/tripcompanion-app/trip-library/issues/new" data-t="issue"></a></p>
 <p style="color:var(--mut);font-size:14px" data-t="note"></p><p><a class="btn" href="privacy.html" data-t="priv"></a></p></main>
 <script>
 // English first, for everyone; the button (or #el in the address) shows the page in Greek
 const T = {
-  en: {h: 'Trip library', other: 'Ελληνικά', sub: 'Ready-made trips for the Trip Companion app. Open them inside the app: My trips → Trip library.', ios: 'Open it in Safari, no App Store', apk: 'Download the app (.apk)',
+  en: {mv1: 'Trip Companion is now Dromolo.', mv2: 'Same app, new name. Do not delete Trip Companion first: open it and it takes your trips there.', h: 'Trip library', other: 'Ελληνικά', sub: 'Ready-made trips for the Trip Companion app. Open them inside the app: My trips → Trip library.', ios: 'Open it in Safari, no App Store', apk: 'Download the app (.apk)',
     give: 'Give your trip', how: 'In the app: Trip library → Give your trip. It opens an issue on GitHub; attach the file.', issue: 'Open an issue', note: 'Times and prices are indicative. Licence CC BY 4.0.', priv: 'Privacy', days: 'days', get: 'Download (.json)', title: 'Trip Companion · Trip library'},
-  el: {h: 'Βιβλιοθήκη ταξιδιών', other: 'English', sub: 'Έτοιμα ταξίδια για την εφαρμογή Trip Companion. Άνοιξέ τα από την εφαρμογή: Τα ταξίδια μου → Βιβλιοθήκη ταξιδιών.', ios: 'Άνοιξέ τη στο Safari, χωρίς App Store', apk: 'Κατέβασε την εφαρμογή (.apk)',
+  el: {mv1: 'Το Trip Companion λέγεται πια Dromolo.', mv2: 'Ίδια εφαρμογή, νέο όνομα. Μη σβήσεις πρώτα το Trip Companion: άνοιξέ το και περνά εκεί τα ταξίδια σου.', h: 'Βιβλιοθήκη ταξιδιών', other: 'English', sub: 'Έτοιμα ταξίδια για την εφαρμογή Trip Companion. Άνοιξέ τα από την εφαρμογή: Τα ταξίδια μου → Βιβλιοθήκη ταξιδιών.', ios: 'Άνοιξέ τη στο Safari, χωρίς App Store', apk: 'Κατέβασε την εφαρμογή (.apk)',
     give: 'Δώρισε το ταξίδι σου', how: 'Από την εφαρμογή: Βιβλιοθήκη ταξιδιών → Δώρισε το ταξίδι σου. Ανοίγει ένα issue στο GitHub· επισύναψε το αρχείο.', issue: 'Άνοιξε issue', note: 'Ώρες και τιμές ενδεικτικές. Άδεια CC BY 4.0.', priv: 'Απόρρητο', days: 'μέρες', get: 'Κατέβασε (.json)', title: 'Trip Companion · Βιβλιοθήκη ταξιδιών'}
 };
 const e = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));

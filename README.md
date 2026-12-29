@@ -1,5 +1,8 @@
 # Trip Companion — trip library
 
+> Trip Companion is now **Dromolo**: same app, new name. New home: **<https://dromolo-app.github.io/>** · [library and downloads](https://github.com/dromolo-app/trip-library).
+> Do not delete Trip Companion first: open it and it takes your trips there. This page stays for those who still have it.
+
 Ready trips for the **Trip Companion** app (Android and iPhone, free, works offline). Each trip is one `tripapp/1` file (JSON):
 days, times, trains, stays, budget, lists.
 

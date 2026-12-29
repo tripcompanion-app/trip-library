@@ -78,5 +78,5 @@
   "pct120": 50
  },
  "countries": {},
- "note": "Rules for the Trip Companion app: pass coverage and seat reservations by train brand (regex, case-insensitive), EU delay compensation, per-country overrides (emergency numbers, plugs, tipping, currency). General guidance only; the official sources win."
+ "note": "Rules for the Dromolo app: pass coverage and seat reservations by train brand (regex, case-insensitive), EU delay compensation, per-country overrides (emergency numbers, plugs, tipping, currency). General guidance only; the official sources win."
 }
