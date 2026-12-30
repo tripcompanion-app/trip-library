@@ -1,6 +1,6 @@
 {
  "schema": "tc-config/1",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Addresses of the free services the Dromolo app uses. First = tried first. Edit here to fix the app without a new APK.",
  "services": {
   "transitous": [
@@ -71,6 +71,38 @@
   "issues": "https://github.com/tripcompanion-app/trip-library/issues/new"
  },
  "news": {
+  "0.5.12": {
+   "el": [
+    "Κράτηση στο email; Πάτα «Κοινοποίηση» και διάλεξε Dromolo: τρένο, λεωφορείο ή διαμονή μπαίνει στο ταξίδι, αφού το δεις. Σε iPhone και υπολογιστή με αντιγραφή.",
+    "Ρώτα τον βοηθό για τουαλέτα, φαρμακείο ή φαγητό κοντά σου: σου δείχνει πραγματικά μέρη σε μικρό χάρτη.",
+    "Τα έτοιμα ταξίδια είναι στα ελληνικά, ολόκληρα. Όσα έχεις ήδη βάλει αλλάζουν μόνο αν το ζητήσεις.",
+    "Οι μέρες φαίνονται ίδιες σε κάθε λίστα και τις βρίσκεις με το όνομα της πόλης."
+   ],
+   "en": [
+    "A booking in your email? Tap “Share” and choose Dromolo: the train, bus or place to stay goes into the trip once you have seen it. On iPhone and computer, copy and paste.",
+    "Ask the assistant for a toilet, a pharmacy or food near you: it shows real places on a small map.",
+    "The ready trips are in English, all of them. Those you have already added change only if you ask.",
+    "Days look the same in every list, and you find them by the name of the town."
+   ],
+   "es": [
+    "¿Una reserva en tu correo? Pulsa «Compartir» y elige Dromolo: el tren, el autobús o el alojamiento entra en el viaje cuando lo hayas visto. En iPhone y ordenador, copia y pega.",
+    "Pide al asistente un aseo, una farmacia o comida cerca: te enseña sitios reales en un mapa pequeño.",
+    "Los viajes preparados están en tu idioma; algunas descripciones siguen en inglés.",
+    "Los días se ven igual en todas las listas y los encuentras por el nombre de la ciudad."
+   ],
+   "de": [
+    "Eine Buchung in der E-Mail? Tippe auf „Teilen“ und wähle Dromolo: Zug, Bus oder Unterkunft kommt in die Reise, sobald du es geprüft hast. Auf iPhone und Computer: kopieren und einfügen.",
+    "Frag den Assistenten nach einer Toilette, einer Apotheke oder Essen in der Nähe: Er zeigt echte Orte auf einer kleinen Karte.",
+    "Die fertigen Reisen sind in deiner Sprache; einige Beschreibungen sind noch auf Englisch.",
+    "Die Tage sehen in jeder Liste gleich aus, und du findest sie über den Namen der Stadt."
+   ],
+   "it": [
+    "Una prenotazione nell’email? Tocca «Condividi» e scegli Dromolo: treno, autobus o alloggio entra nel viaggio dopo che l’hai visto. Su iPhone e computer, copia e incolla.",
+    "Chiedi all’assistente un bagno, una farmacia o qualcosa da mangiare vicino a te: ti mostra posti reali su una piccola mappa.",
+    "I viaggi pronti sono nella tua lingua; alcune descrizioni sono ancora in inglese.",
+    "I giorni sono uguali in ogni elenco e li trovi con il nome della città."
+   ]
+  },
   "0.5.11": {
    "el": [
     "Το Trip Companion λέγεται πια Dromolo. Τα ταξίδια, τα έξοδα και τα έγγραφά σου έρχονται όλα μαζί.",
