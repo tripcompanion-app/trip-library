@@ -71,6 +71,38 @@
   "issues": "https://github.com/tripcompanion-app/trip-library/issues/new"
  },
  "news": {
+  "0.5.13": {
+   "el": [
+    "Μέσα στο τρένο, το «Σήμερα» αρχίζει με αυτό: πότε φτάνει και σε πόση ώρα, και μετά τα μεσάνυχτα.",
+    "Πιο καθαρά λόγια και σειρά σε κάθε οθόνη. Οι μέρες που πέρασαν μαζεύονται σε μία γραμμή.",
+    "Έσβησες ταξίδι κατά λάθος; Μένει 30 μέρες στα «Διαγραμμένα», με τα έξοδα και τα έγγραφά του.",
+    "Ο βοηθός απαντά και χωρίς internet: τι έχω στις 11 Ιουλίου, τι ώρα είναι στη Ρώμη, πρόσθεσε έξοδο 12 ευρώ."
+   ],
+   "en": [
+    "On the train, Today starts with it: when it arrives and how long is left, also after midnight.",
+    "Clearer words and order on every screen. The days that have passed fold into one line.",
+    "Deleted a trip by mistake? It stays 30 days under “Deleted”, with its expenses and documents.",
+    "The assistant also answers without internet: what is on 11 July, what time it is in Rome, add an expense of 12 euros."
+   ],
+   "es": [
+    "En el tren, «Hoy» empieza por él: cuándo llega y cuánto falta, también después de medianoche.",
+    "Palabras y orden más claros en cada pantalla. Los días que ya pasaron se recogen en una línea.",
+    "¿Has borrado un viaje sin querer? Se queda 30 días en «Eliminados», con sus gastos y documentos.",
+    "El asistente también responde sin internet: qué hay el 11 de julio, qué hora es en Roma, añade un gasto de 12 euros."
+   ],
+   "de": [
+    "Im Zug beginnt „Heute“ mit ihm: wann er ankommt und wie lange es noch dauert, auch nach Mitternacht.",
+    "Klarere Worte und Reihenfolge auf jedem Bildschirm. Vergangene Tage stehen in einer Zeile.",
+    "Eine Reise versehentlich gelöscht? Sie bleibt 30 Tage unter „Gelöscht“, mit Ausgaben und Dokumenten.",
+    "Der Assistent antwortet auch ohne Internet: Was ist am 11. Juli, wie spät ist es in Rom, Ausgabe von 12 Euro hinzufügen."
+   ],
+   "it": [
+    "In treno, «Oggi» comincia da lì: quando arriva e quanto manca, anche dopo mezzanotte.",
+    "Parole e ordine più chiari in ogni schermata. I giorni passati si raccolgono in una riga.",
+    "Hai cancellato un viaggio per sbaglio? Resta 30 giorni in «Eliminati», con spese e documenti.",
+    "L’assistente risponde anche senza internet: cosa c’è l’11 luglio, che ore sono a Roma, aggiungi una spesa di 12 euro."
+   ]
+  },
   "0.5.12": {
    "el": [
     "Κράτηση στο email; Πάτα «Κοινοποίηση» και διάλεξε Dromolo: τρένο, λεωφορείο ή διαμονή μπαίνει στο ταξίδι, αφού το δεις. Σε iPhone και υπολογιστή με αντιγραφή.",
